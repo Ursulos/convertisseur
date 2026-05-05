@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unité</title>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body>
+    <div class="container">
+  <h1>🧮 Convertisseur</h1>
+
+  <div class="card">
+    <input type="number" id="inputValue" placeholder="Entrer une valeur">
+
+    <select id="conversionType">
+      <option value="kmToMiles">Kilomètres → Miles</option>
+      <option value="milesToKm">Miles → Kilomètres</option>
+      <option value="cToF">Celsius → Fahrenheit</option>
+      <option value="fToC">Fahrenheit → Celsius</option>
+    </select>
+
+    <button onclick="convert()">Convertir</button>
+
+    <div id="result">Résultat : —</div>
+  </div>
+</div>
+<script src="public/js/script.js"></script>
+</body>
+</html>
